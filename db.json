@@ -1,0 +1,49 @@
+{
+  "menu": {
+    "bases": [
+      { "id": "classic-beef", "title": "Classic Beef Burger" },
+      { "id": "grilled-chicken", "title": "Grilled Chicken Burger" }
+    ]
+  },
+  "steps": {
+    "bun": {
+      "id": "bun",
+      "type": "multiple-choice",
+      "instruction": "Choose your bun",
+      "options": ["Sesame", "Brioche", "Lettuce Wrap"]
+    },
+    "sauce": {
+      "id": "sauce",
+      "type": "text",
+      "instruction": "How many sauce servings?"
+    },
+    "presentation": {
+      "id": "presentation",
+      "type": "image-selection",
+      "instruction": "Choose your burger presentation",
+      "imageOptions": [
+        { "url": "presentation1.jpg" },
+        { "url": "presentation2.jpg" },
+        { "url": "presentation3.jpg" }
+      ]
+    },
+    "toppings": {
+      "id": "toppings",
+      "type": "multi-select",
+      "instruction": "Pick toppings",
+      "options": ["Lettuce", "Tomato", "Pickles", "Onions"]
+    },
+    "sauces": {
+      "id": "sauces",
+      "type": "multi-select",
+      "instruction": "Pick sauces",
+      "options": ["Ketchup", "Mayo", "Spicy Chipotle"]
+    },
+    "extras": {
+      "id": "extras",
+      "type": "multi-select",
+      "instruction": "Add extras?",
+      "options": ["Cheese", "Bacon", "Double Patty"]
+    }
+  }
+}
